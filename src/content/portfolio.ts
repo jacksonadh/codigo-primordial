@@ -11,6 +11,17 @@ export interface PortfolioProject {
 
 export const portfolioProjects: PortfolioProject[] = [
   {
+    title: 'LifePlan',
+    client: 'Código Primordial',
+    description:
+      'Uma aplicação para transformar objetivos em planos de ação, desenvolver hábitos e acompanhar sua evolução pessoal.',
+    image: '/assets/portfolio/lifeplan.jpg',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PWA'],
+    metrics: ['Produtividade', 'Metas e hábitos'],
+    liveUrl: 'https://lifeplan.codigoprimordial.com/',
+    repoUrl: null,
+  },
+  {
     title: 'Meu Caminho financeiro',
     client: 'Código Primordial',
     description:
